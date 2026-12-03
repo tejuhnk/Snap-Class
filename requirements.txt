@@ -1,0 +1,27 @@
+numpy
+pandas
+
+#Face Recognition
+scikit-learn
+
+# dlib => Used for Face recognition (creates box for face detection and recognition)
+dlib-bin
+
+# used for detailed face recognition and converting # face images into embeddings
+# this library is developed by a person and repo is on github so we will install the repo library using pip install git+
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# Supabase provides database around 2 GB free. Provides postgress sql and sql
+supabase
+
+# bcrypt => Used for password
+bcrypt
+
+# segno => Used for QR code generation when URL is feeded
+segno
+
+#pillow => Used for image preproccessing 
+pillow
+
+# streamlit => Frontend library
