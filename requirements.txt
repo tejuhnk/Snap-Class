@@ -25,3 +25,4 @@ segno
 pillow
 
 # streamlit => Frontend library
+streamlit
