@@ -10,11 +10,11 @@ import io
 def share_subject_dialog(subject_name, subject_code):
 
     # Domain of the deployed SnapClass application
-    app_domain = "snapclass-main.streamlit.app"
+    app_domain = "snapclass-main-11.streamlit.app"
 
     # Generate a joining URL using the subject's unique code
     # When students open this URL, they can join the corresponding subject
-    app_domain = "snapclass-main.streamlit.app"
+    app_domain = "snapclass-main-11.streamlit.app"
     join_url = f"{app_domain}/?join-code={subject_code}"
 
     # Display the dialog heading
