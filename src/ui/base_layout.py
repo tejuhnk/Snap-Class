@@ -28,7 +28,7 @@ def style_background_dashboard():
         <style>
 
                 .stApp {
-                    background: #E0E3FF !important;
+                    background:  #C8CEE3 !important;
                 }
 
         </style>  
@@ -137,11 +137,68 @@ div[data-testid="stVerticalBlock"] {
 }
 
 
+/* Input labels */
+div[data-testid="stWidgetLabel"] p,
+label p {
+    color: #31333F !important;
+    font-family: 'Outfit', sans-serif !important;
+}
 
+/* Input boxes */
+div[data-baseweb="input"],
+div[data-baseweb="base-input"] {
+    background-color: #F0F2F6 !important;
+    border: none !important;
+    border-radius: 0.75rem !important;
+}
+
+div[data-baseweb="input"] input {
+    background-color: transparent !important;
+    color: #31333F !important;
+}
+
+div[data-baseweb="input"] input::placeholder {
+    color: #808495 !important;
+}
+
+/* Password eye button: round pill */
+div[data-baseweb="input"] button {
+    border-radius: 999px !important;
+    padding: 4px 12px !important;
+}
 
             button:hover{
-                transform :scale(1.05)}
+                transform :scale(1.05)
+            }
+hr,
+div[data-testid="stDivider"] hr {
+    border: none !important;
+    border-top: 0.5px solid #000000 !important;
+    background-color: #000000 !important;
+    height: 0 !important;
+    opacity: 1 !important;
+}
         </style>  
 
                 """
             ,unsafe_allow_html=True)
+
+
+def style_background_login():
+    st.markdown("""
+        <style>
+            .stApp {
+                background: #E0E3FF !important;
+            }
+
+            /* Divider line: solid black */
+            hr,
+            div[data-testid="stDivider"] hr {
+                border: none !important;
+                border-top: 1.5px solid #000000 !important;
+                background-color: #000000 !important;
+                height: 0 !important;
+                opacity: 1 !important;
+            }
+        </style>
+    """, unsafe_allow_html=True)

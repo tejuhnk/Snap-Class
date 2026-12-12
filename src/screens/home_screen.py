@@ -1,9 +1,9 @@
 
 import streamlit as st
 
-from components.header import header_home
-from ui.base_layout import style_background_home
-from ui.base_layout import style_base_layout
+from src.components.header import header_home
+from src.ui.base_layout import style_background_home
+from src.ui.base_layout import style_base_layout
 
 
 def home_screen():

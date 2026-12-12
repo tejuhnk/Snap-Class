@@ -1,10 +1,6 @@
-.env
-.vscode
-
-*.pyc
+venv311/
+.venv/
 __pycache__/
-.DS_Store
-venv/
-
-.streamlit/
-dist/
+*.pyc
+.env
+.streamlit/secrets.toml

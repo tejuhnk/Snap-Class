@@ -1,3 +1,7 @@
+
+# streamlit => Frontend library
+streamlit
+
 numpy
 pandas
 
@@ -24,5 +28,8 @@ segno
 #pillow => Used for image preproccessing 
 pillow
 
-# streamlit => Frontend library
-streamlit
+
+
+# Voice recognition
+librosa
+resemblyzer
