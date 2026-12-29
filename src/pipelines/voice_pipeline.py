@@ -1,5 +1,7 @@
 from resemblyzer import VoiceEncoder, preprocess_wav
 import numpy as np 
+if not hasattr(np, "row_stack"):
+    np.row_stack = np.vstack
 import io
 import librosa
 import streamlit as st

@@ -2,7 +2,7 @@
 # streamlit => Frontend library
 streamlit
 
-numpy<2.0
+numpy
 pandas
 
 #Face Recognition
